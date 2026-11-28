@@ -39,7 +39,6 @@ Example command:
 Invoke-RestMethod -Method Post -Uri http://127.0.0.1:5000/devices/kitchen-light/commands -ContentType 'application/json' -Body '{"command":"turn_on"}'
 ```
 
-An unsupported command returns a structured `400` response. An unknown device returns `404`.
 
 ## Scope and limitations
 
