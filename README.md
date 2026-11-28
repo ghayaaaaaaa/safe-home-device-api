@@ -1,5 +1,7 @@
 # Safe Home Device API
 
+**Portfolio attribution:** Ghaya Fouad · **Implementation:** AI-assisted clean-room sample
+
 A local Flask API for simulating a small set of home devices. It demonstrates a bounded command surface, strict JSON validation, predictable errors, and an application factory without connecting to hardware.
 
 ## Safety-focused design
@@ -41,10 +43,8 @@ An unsupported command returns a structured `400` response. An unknown device re
 
 ## Scope and limitations
 
-This is a local simulator, not a smart-home controller. It has no authentication, authorization, persistent storage, hardware integration, or production server configuration. Keep it on loopback; do not expose it to a network or use it to control real devices. Flask's built-in server is for local development, not production.
-
-No runtime or automated test result is claimed for this portfolio sample.
+This is a local simulator, not a smart-home controller. It has no authentication, authorization, persistent storage, hardware integration, or production server configuration. Keep it on loopback; do not expose it to a network or use it to control real devices. Flask's built-in server is for local development, not production. No runtime or automated test result is claimed for this portfolio sample.
 
 ## Provenance
 
-This AI-assisted clean rewrite is inspired by a smart-home Flask and serial API notebook supplied by Ghaya. The original notebook, hardware code, credentials, and data are not included. The sample simulates fictional devices and does not train a model. No open-source license is included.
+Presented under the name Ghaya Fouad. This AI-assisted clean rewrite is inspired by a smart-home Flask and serial API notebook supplied by Ghaya. The original notebook, hardware code, credentials, client identifiers, and data are not included. The sample simulates fictional devices and does not train a model. No open-source license is included.
